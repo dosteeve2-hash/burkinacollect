@@ -27,5 +27,10 @@
     "tailwindcss": "^4.1.10",
     "typescript": "^5",
     "vitest": "^4.1.11"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.23"
+    }
   }
 }
